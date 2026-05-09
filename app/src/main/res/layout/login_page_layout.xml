@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:padding="16dp"
+    android:background="@drawable/background_theme">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_height="160dp"
+            android:layout_width="160dp"
+            android:src="@mipmap/icon_logo_notxt_round"
+            android:background="@drawable/rounded_logo"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/bungee_regular"
+            android:gravity="center"
+            android:text="Jepoy's Pares!"
+            android:textColor="@color/white"
+            android:textSize="40sp" />
+
+        <TextView
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:text="Tender. Sweet. Savory"
+            android:gravity="center"
+            android:layout_marginTop="-30dp"
+            android:textColor="@color/white"
+            android:fontFamily="@font/oswald_variablefont_wght"
+            android:textSize="23sp"/>
+
+        <EditText
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:layout_marginTop="32dp"
+            android:hint="Username"
+            android:textColor="@color/white"
+            android:textColorHint="@color/white"
+            android:textSize="20sp"
+            android:background="@drawable/rounded_corner_placeholder"
+            android:padding="18dp"
+            android:inputType="text"
+            android:id="@+id/username_input"/>
+
+        <EditText
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:layout_marginTop="16dp"
+            android:hint="Password"
+            android:textColor="@color/white"
+            android:textColorHint="@color/white"
+            android:textSize="20sp"
+            android:background="@drawable/rounded_corner_placeholder"
+            android:padding="18dp"
+            android:inputType="textPassword"
+            android:id="@+id/password_input"/>
+
+        <Button
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:background="@drawable/rounded_corner_button"
+            android:gravity="center"
+            android:text="Log In"
+            android:backgroundTint="@color/white"
+            android:textColor="#F44336"
+            android:padding="18dp"
+            android:layout_marginTop="32dp"
+            android:textSize="18sp"
+            android:id="@+id/login_btn"/>
+
+        <Button
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:background="@android:color/transparent"
+            android:text="Sign Up?"
+            android:textSize="18sp"
+            android:textColor="@color/white"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:id="@+id/signup_redirect_btn"/>
+
+    </LinearLayout>
+
+</RelativeLayout>

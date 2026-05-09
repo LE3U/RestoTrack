@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">RestoTrack</string>
+    <string name="greeting_format">Hello, %1$s! Welcome Back.</string>
+    <string name="welcome_back">Welcome back to RestoTrack</string>
+    <string name="todays_overview">Today\'s Overview</string>
+    <string name="orders">Orders</string>
+    <string name="income">Income</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="new_order">New Order</string>
+    <string name="inventory">Inventory</string>
+    <string name="order_history">Order History</string>
+    <string name="dish_stats">Dish Stats</string>
+    <string name="profile">Profile</string>
+    <string name="default_user">User</string>
+    <string name="zero">0</string>
+    <string name="zero_currency">Php0.00</string>
+    <string name="brand_name">Jepoy\'s Pares!</string>
+    <string name="logo_desc">RestoTrack Logo</string>
+</resources>
